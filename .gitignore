@@ -1,0 +1,16 @@
+# Игнорируем всё и разрешаем только файлы самой работы
+*
+
+!.gitignore
+!README.md
+!pyproject.toml
+
+!src/
+!src/algokit/
+!src/algokit/*.py
+
+!tests/
+!tests/*.py
+
+# не отправлять
+benchmark.md
